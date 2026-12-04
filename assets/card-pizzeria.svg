@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="220" viewBox="0 0 420 220">
+<style>.f{font-family:'Segoe UI',Helvetica,Arial,sans-serif}</style>
+<rect x="1" y="1" width="418" height="218" rx="12" fill="#3b5b9a" fill-opacity="0.06" stroke="#3b5b9a" stroke-opacity="0.35" stroke-width="1.5"/>
+<rect x="24" y="24" width="48" height="48" rx="10" fill="#3b5b9a"/>
+<text x="48" y="55" text-anchor="middle" class="f" font-size="18" font-weight="700" fill="#fff">EP</text>
+<text x="88" y="46" class="f" font-size="21" font-weight="700" fill="#3b5b9a">Eloquent Pizzeria</text>
+<text x="89" y="67" class="f" font-size="11" font-weight="600" fill="#8b93a5" letter-spacing="1">DAW</text>
+<text x="24" y="108" class="f" font-size="14" fill="#8b93a5">Sistema de pedidos con área de</text>
+<text x="24" y="129" class="f" font-size="14" fill="#8b93a5">cliente, roles y panel de</text>
+<text x="24" y="150" class="f" font-size="14" fill="#8b93a5">administración con estadísticas.</text>
+<rect x="24" y="174" width="74.5" height="24" rx="6" fill="none" stroke="#3b5b9a" stroke-width="1.5"/>
+<text x="61.25" y="190" text-anchor="middle" class="f" font-size="12" font-weight="600" fill="#3b5b9a">Laravel</text>
+<rect x="106.5" y="174" width="82.0" height="24" rx="6" fill="none" stroke="#3b5b9a" stroke-width="1.5"/>
+<text x="147.5" y="190" text-anchor="middle" class="f" font-size="12" font-weight="600" fill="#3b5b9a">Eloquent</text>
+<rect x="196.5" y="174" width="89.5" height="24" rx="6" fill="none" stroke="#3b5b9a" stroke-width="1.5"/>
+<text x="241.25" y="190" text-anchor="middle" class="f" font-size="12" font-weight="600" fill="#3b5b9a">Bootstrap</text>
+</svg>

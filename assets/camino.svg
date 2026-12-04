@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="215" viewBox="0 0 900 215">
+<style>.f{font-family:'Segoe UI',Helvetica,Arial,sans-serif}</style>
+<line x1="250" y1="60" x2="650" y2="60" stroke="#8b93a5" stroke-opacity="0.6" stroke-width="2" stroke-dasharray="6 6"/>
+<polygon points="652,53 666,60 652,67" fill="#8b93a5" fill-opacity="0.8"/>
+<text x="450" y="48" text-anchor="middle" class="f" font-size="13" fill="#8b93a5" letter-spacing="2">DE LA WEB A LOS DATOS</text>
+<circle cx="200" cy="60" r="34" fill="#3b5b9a"/><text x="200" y="70" text-anchor="middle" class="f" font-size="26" font-weight="700" fill="#fff">D</text>
+<text x="200" y="130" text-anchor="middle" class="f" font-size="21" font-weight="700" fill="#3b5b9a">DAW</text>
+<text x="200" y="156" text-anchor="middle" class="f" font-size="14" fill="#8b93a5">Desarrollo de Aplicaciones Web</text>
+<text x="200" y="178" text-anchor="middle" class="f" font-size="14" fill="#8b93a5">PHP · Laravel · Symfony · Angular</text>
+<text x="200" y="204" text-anchor="middle" class="f" font-size="13" font-weight="600" fill="#3b5b9a">TITULADA</text>
+<circle cx="700" cy="60" r="34" fill="#0d9488"/><text x="700" y="70" text-anchor="middle" class="f" font-size="26" font-weight="700" fill="#fff">M</text>
+<text x="700" y="130" text-anchor="middle" class="f" font-size="21" font-weight="700" fill="#0d9488">Máster en IA y Big Data</text>
+<text x="700" y="156" text-anchor="middle" class="f" font-size="14" fill="#8b93a5">Máster de FP · Stucom Pelai</text>
+<text x="700" y="178" text-anchor="middle" class="f" font-size="14" fill="#8b93a5">Python · Big Data · Machine Learning</text>
+<text x="700" y="204" text-anchor="middle" class="f" font-size="13" font-weight="600" fill="#0d9488">EN CURSO · 2026 – 2027</text>
+</svg>
