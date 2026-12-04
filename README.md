@@ -16,14 +16,17 @@
 
 ## 👩‍💻 Sobre mí
 
-Soy **Olalla Sánchez Bernad**, desarrolladora de **Barcelona**. Vengo del **Desarrollo de Aplicaciones Web (DAW)** y ahora estudio el **Máster de FP en Inteligencia Artificial y Big Data** en **Stucom Pelai**.
+Soy **Olalla Sánchez Bernad**, de **Barcelona**. Soy **Técnica Superior en Desarrollo de Aplicaciones Web (DAW)** y ahora estudio el **Máster de FP en Inteligencia Artificial y Big Data** en **Stucom Pelai**.
 
-Me gusta construir aplicaciones completas: desde **backends con Laravel y Symfony** y **frontends con Angular** hasta **pipelines de datos y modelos con Python**.
+En **DAW** aprendí a crear aplicaciones web completas: backend con **PHP, Laravel y Symfony**, frontend con **Angular y TypeScript** y bases de datos **MySQL**.
 
-- 🔭 **Ahora mismo:** un modelo de viabilidad de centros de datos y un optimizador de rutas de reparto, los dos en Python
-- 🌱 **Aprendiendo:** machine learning, ingeniería de datos y Big Data
+En el **máster** llevo ese perfil al mundo de los datos: recoger y limpiar datos públicos con **Python**, organizarlos en un **Data Lake** y usarlos para entrenar modelos y crear cuadros de mando.
+
+- 🌐 **De DAW:** APIs REST, aplicaciones Laravel con Eloquent y Livewire, y full-stack con Symfony + Angular
+- 🤖 **Del máster:** Big Data, machine learning, Data Lakes con DuckDB y simuladores en Streamlit
+- 🔭 **Ahora mismo:** un modelo de viabilidad de centros de datos y un optimizador de rutas de reparto
 - 🤝 **Trabajo en equipo:** issues, ramas y pull requests en GitHub
-- 🌍 **Idiomas:** Español · Catalán · Inglés
+- 🌍 **Idiomas:** Español · Catalán
 
 ---
 
