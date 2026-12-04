@@ -32,7 +32,6 @@ Mi base está en el desarrollo web full-stack: aplicaciones con **Laravel** y **
 
 <p align="center">
   <a href="https://github.com/Kiddgoby/Odontolog-a-backend"><img src="assets/card-odontologia.svg" alt="Odontología" width="49%" /></a>
-  <a href="https://github.com/OlallaSanchez17/MP0613_RA6RA7RA8_EXAMEN_Olalla_Sanchez"><img src="assets/card-pizzeria.svg" alt="Eloquent Pizzeria" width="49%" /></a>
   <a href="https://github.com/OlallaSanchez17/-MP0613_RA6RA7RA8_Eloquent-Laracoffee_Olalla_Sanchez"><img src="assets/card-laracoffee.svg" alt="Laracoffee" width="49%" /></a>
   <a href="https://github.com/OlallaSanchez17/PoyectoJava"><img src="assets/card-people.svg" alt="People" width="49%" /></a>
 </p>
