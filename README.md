@@ -10,9 +10,7 @@
   <a href="https://github.com/OlallaSanchez17"><img src="https://img.shields.io/badge/GitHub-OlallaSanchez17-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
   <a href="https://www.linkedin.com/in/olalla-sanchez-bernad-1bb562305/"><img src="https://img.shields.io/badge/LinkedIn-Olalla%20S%C3%A1nchez%20Bernad-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:olallasanchezbernad08@gmail.com"><img src="https://img.shields.io/badge/Email-olallasanchezbernad08%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <img src="https://img.shields.io/badge/Ubicaci%C3%B3n-Barcelona-F72585?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Ubicación" />
-  <img src="https://img.shields.io/badge/Abierta%20a-Oportunidades-2EA44F?style=for-the-badge" alt="Abierta a oportunidades" />
-</p>
+  <img src="https://img.shields.io/badge/Ubicaci%C3%B3n-Barcelona-F72585?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Ubicación" /></p>
 
 ---
 
